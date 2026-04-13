@@ -1,27 +1,27 @@
-# Afriroad Travel & Tours — Site Web Professionnel
+# Afriroad Travel & Tours — Professional Website
 
-## L'entreprise
-Afriroad Travel & Tours est une agence de voyage basée à Lomé, Togo, 
-spécialisée dans l'organisation de séjours et circuits en Afrique de 
-l'Ouest et à l'international. Elle propose également des road trips en groupe 
-et une assistance visa complète.
+## The Business
+Afriroad Travel & Tours is a travel agency based in Lomé, Togo,
+specialized in organizing trips and circuits across West Africa
+and internationally. It also offers group road trips
+and complete visa assistance.
 
-## Le problème résolu
-Avant ce site, Afriroad n'avait aucune présence en ligne professionnelle. 
-Les clients potentiels ne pouvaient pas découvrir les destinations, voir 
-les services, ni contacter l'agence facilement. Tout passait uniquement 
-par le bouche-à-oreille, ce qui limitait la visibilité et la croissance.
+## The Problem Solved
+Before this website, Afriroad had no professional online presence.
+Potential clients could not discover the destinations, view
+the services, or contact the agency easily. Everything relied
+on word of mouth, which limited visibility and growth.
 
-## Comment le site attire les clients
-Le site permet de parcourir les destinations, découvrir le prochain 
-road trip avec activités et prix, et soumettre une demande de devis qui 
-arrive directement sur WhatsApp. Le bouton flottant WhatsApp permet de 
-contacter l'agence en un seul clic depuis n'importe quelle page.
+## How the Website Attracts Clients
+The website allows visitors to browse destinations, discover the next
+road trip with activities and pricing, and submit a quote request that
+goes directly to WhatsApp. The floating WhatsApp button allows
+clients to contact the agency in one click from any page.
 
-## Technologies utilisées
+## Technologies Used
 - HTML5
 - CSS3
-- JavaScript 
+- JavaScript
 
-## Lien du site en direct
+## Live Website
 https://lighthearted-kulfi-5af191.netlify.app/
